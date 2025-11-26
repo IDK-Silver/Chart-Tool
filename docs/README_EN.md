@@ -76,6 +76,8 @@ uv run chart-tool \
 
 ## 🖼️ Gallery
 
+<div align="center">
+
 <table>
   <tr>
     <td align="center">
@@ -97,6 +99,8 @@ uv run chart-tool \
     </td>
   </tr>
 </table>
+
+</div>
 
 ## 📖 Usage
 

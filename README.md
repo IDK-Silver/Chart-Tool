@@ -76,6 +76,8 @@ uv run chart-tool \
 
 ## 🖼️ 範例展示
 
+<div align="center">
+
 <table>
   <tr>
     <td align="center">
@@ -97,6 +99,8 @@ uv run chart-tool \
     </td>
   </tr>
 </table>
+
+</div>
 
 ## 📖 使用方式
 
