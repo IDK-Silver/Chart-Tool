@@ -1,16 +1,63 @@
-[中文版](../README.md)
+<div align="center">
 
-# Chart Tool
+# 📊 Chart Tool
 
-A command-line tool for generating comparison bar charts from CSV data.
+**Elegant CLI tool for generating professional comparison charts**
 
-## Build
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![uv](https://img.shields.io/badge/uv-latest-green.svg)](https://github.com/astral-sh/uv)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/IDK-Silver/chart-tool/pulls)
+
+<p align="center">
+  <i>Transform CSV data into professional comparison charts with a single command</i>
+</p>
+
+[中文版](../README.md) | [English Readme](README_EN.md)
+
+</div>
+
+## 📑 Table of Contents
+
+- [✨ Features](#-features)
+- [🤔 Why Chart Tool?](#-why-chart-tool)
+- [🚀 Installation](#-installation)
+- [🎯 Quick Start](#-quick-start)
+- [🖼️ Gallery](#️-gallery)
+- [📖 Usage](#-usage)
+- [💡 Examples](#-examples)
+- [📋 CSV Format](#-csv-format)
+- [📁 Project Structure](#-project-structure)
+- [⭐ Star History](#-star-history)
+
+## ✨ Features
+
+- 🚀 **Easy to Use** - Generate professional charts with a single command
+- 📈 **Multi-metric Support** - Compare multiple metrics at a glance
+- 🎨 **Smart Color Palette** - Automatic beautiful color generation
+- 🔍 **Highlight Support** - Easily emphasize key data points
+- 📏 **Axis Break** - Handle data with large value gaps
+- 🎯 **Flexible Sorting** - Support ascending, descending, or custom order
+- 📊 **High-quality Output** - Export high-resolution images
+- 🛠 **Highly Customizable** - Rich parameters for various needs
+
+## 🤔 Why Chart Tool?
+
+| Problem | Chart Tool Solution |
+|---------|-------------------|
+| 📉 Excel charts not professional enough? | Generate publication-quality vector graphics |
+| 🔄 Manual adjustments time-consuming? | Command-line automation, scriptable |
+| 🎨 Color selection difficult? | Built-in smart color system |
+| 📊 Multiple data comparisons confusing? | Clear grouped comparison visualization |
+| 💻 Need programmatic generation? | Perfect CI/CD integration support |
+
+## 🚀 Installation
 
 ```bash
 uv sync
 ```
 
-## Quick Start
+## 🎯 Quick Start
 
 ```bash
 uv run chart-tool \
@@ -23,9 +70,35 @@ uv run chart-tool \
     --break-axis
 ```
 
-![Quick Start Example](images/quickstart.png)
+<div align="center">
+  <img src="images/quickstart.png" alt="Quick Start Example" width="600"/>
+</div>
 
-## Usage
+## 🖼️ Gallery
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="images/quickstart.png" alt="Single Metric" width="350"/>
+      <br>
+      <sub><b>Single Metric Comparison</b></sub>
+    </td>
+    <td align="center">
+      <img src="images/multi-highlight.png" alt="Multi Highlight" width="350"/>
+      <br>
+      <sub><b>Multiple Highlights + Smart Colors</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="images/multi-metric.png" alt="Multi Metrics" width="700"/>
+      <br>
+      <sub><b>Multi-metric Comparison</b></sub>
+    </td>
+  </tr>
+</table>
+
+## 📖 Usage
 
 ```bash
 uv run chart-tool [OPTIONS]
@@ -57,7 +130,7 @@ uv run chart-tool [OPTIONS]
 | `--dpi` | - | 200 | Output resolution |
 | `--base-color` | - | #B8B8B8 | Color for non-highlighted items |
 
-## Examples
+## 💡 Examples
 
 ### Single Metric Chart
 
@@ -132,7 +205,7 @@ uv run chart-tool \
     --highlight "Model-A"
 ```
 
-## CSV Format
+## 📋 CSV Format
 
 The CSV should have a wide format. By default, the first column is used as labels:
 
@@ -156,17 +229,41 @@ MAE,RMSE,MAPE,Method
 uv run chart-tool -i data.csv -o chart.png -m MAE --label-column "Method"
 ```
 
-## Module Structure
+## 📁 Project Structure
 
 ```
 src/
   chart_tool/
-    __init__.py
-    __main__.py
-    cli.py
-    plot.py
-    utils.py
-data/
+    __init__.py      # Package initialization
+    __main__.py      # Module entry point
+    cli.py           # Typer CLI
+    plot.py          # Plotting functions
+    utils.py         # Utility functions
+data/                # Sample data
   pems_bay.csv
   metr_la.csv
 ```
+
+## 🤝 Contributing
+
+Issues and Pull Requests are welcome!
+
+## 📜 License
+
+MIT License
+
+## ⭐ Star History
+
+<div align="center">
+
+[![Star History Chart](https://api.star-history.com/svg?repos=IDK-Silver/chart-tool&type=Date)](https://star-history.com/#IDK-Silver/chart-tool&Date)
+
+</div>
+
+---
+
+<div align="center">
+  Made with ❤️ by developers for developers
+  <br>
+  If you find this useful, please give us a ⭐ Star!
+</div>

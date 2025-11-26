@@ -1,16 +1,63 @@
-# Chart Tool
-[ [English Readme] ](docs/README_EN.md)
+<div align="center">
 
+# 📊 Chart Tool
 
-CLI 圖表工具，用 CSV 生成比較長條圖。
+**優雅的命令列圖表生成工具，專為數據比較而生**
 
-## 建置
+[![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
+[![uv](https://img.shields.io/badge/uv-latest-green.svg)](https://github.com/astral-sh/uv)
+[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](https://github.com/IDK-Silver/chart-tool/pulls)
+
+<p align="center">
+  <i>一行指令，將 CSV 數據轉換成專業的比較長條圖</i>
+</p>
+
+[English Readme](docs/README_EN.md) | [中文文檔](README.md)
+
+</div>
+
+## 📑 目錄
+
+- [✨ 特性](#-特性)
+- [🤔 為什麼選擇 Chart Tool？](#-為什麼選擇-chart-tool)
+- [🚀 安裝](#-安裝)
+- [🎯 Quick Start](#-quick-start)
+- [🖼️ 範例展示](#️-範例展示)
+- [📖 使用方式](#-使用方式)
+- [💡 範例](#-範例)
+- [📋 CSV 格式](#-csv-格式)
+- [📁 專案結構](#-專案結構)
+- [⭐ Star History](#-star-history)
+
+## ✨ 特性
+
+- 🚀 **簡單易用** - 一行指令即可生成專業圖表
+- 📈 **多指標支持** - 同時比較多個指標，一目了然
+- 🎨 **智能配色** - 自動生成美觀的顏色搭配
+- 🔍 **重點突出** - 輕鬆標示關鍵數據點
+- 📏 **軸線中斷** - 自動處理數值差距大的數據
+- 🎯 **靈活排序** - 支援升序、降序或自定義排序
+- 📊 **高品質輸出** - 支援高解析度圖片輸出
+- 🛠 **高度可定制** - 豐富的參數滿足各種需求
+
+## 🤔 為什麼選擇 Chart Tool？
+
+| 問題 | Chart Tool 解決方案 |
+|------|---------------------|
+| 📉 Excel 圖表不夠專業？ | 生成出版級品質的向量圖形 |
+| 🔄 手動調整耗時費力？ | 命令列自動化，可整合腳本 |
+| 🎨 配色選擇困難？ | 內建智能配色系統 |
+| 📊 多組數據比較混亂？ | 清晰的分組對比視覺化 |
+| 💻 需要程式化生成？ | 完美支援 CI/CD 整合 |
+
+## 🚀 安裝
 
 ```bash
 uv sync
 ```
 
-## Quick Start
+## 🎯 Quick Start
 
 ```bash
 uv run chart-tool \
@@ -23,9 +70,35 @@ uv run chart-tool \
     --break-axis
 ```
 
-![Quick Start Example](docs/images/quickstart.png)
+<div align="center">
+  <img src="docs/images/quickstart.png" alt="Quick Start Example" width="600"/>
+</div>
 
-## 使用方式
+## 🖼️ 範例展示
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="docs/images/quickstart.png" alt="單一指標" width="350"/>
+      <br>
+      <sub><b>單一指標比較</b></sub>
+    </td>
+    <td align="center">
+      <img src="docs/images/multi-highlight.png" alt="多重點" width="350"/>
+      <br>
+      <sub><b>多重點突出顯示 + 智能自動配色</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="docs/images/multi-metric.png" alt="多指標" width="700"/>
+      <br>
+      <sub><b>多指標同時比較</b></sub>
+    </td>
+  </tr>
+</table>
+
+## 📖 使用方式
 
 ```bash
 uv run chart-tool [OPTIONS]
@@ -57,7 +130,7 @@ uv run chart-tool [OPTIONS]
 | `--dpi` | - | 200 | 輸出解析度 |
 | `--base-color` | - | #B8B8B8 | 未突出的顏色 |
 
-## 範例
+## 💡 範例
 
 ### 單一指標
 
@@ -132,7 +205,7 @@ uv run chart-tool \
     --highlight "Model-A"
 ```
 
-## CSV 格式
+## 📋 CSV 格式
 
 預設第一欄為標籤：
 
@@ -156,7 +229,7 @@ MAE,RMSE,MAPE,Method
 uv run chart-tool -i data.csv -o chart.png -m MAE --label-column "Method"
 ```
 
-## 專案結構
+## 📁 專案結構
 
 ```
 src/
@@ -170,3 +243,27 @@ data/                # 範例資料
   pems_bay.csv
   metr_la.csv
 ```
+
+## 🤝 貢獻
+
+歡迎提交 Issue 和 Pull Request！
+
+## 📜 License
+
+MIT License
+
+## ⭐ Star History
+
+<div align="center">
+
+[![Star History Chart](https://api.star-history.com/svg?repos=IDK-Silver/chart-tool&type=Date)](https://star-history.com/#IDK-Silver/chart-tool&Date)
+
+</div>
+
+---
+
+<div align="center">
+  Made with ❤️ by developers for developers
+  <br>
+  如果覺得有用，請給我們一個 ⭐ Star！
+</div>
